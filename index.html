@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Frame Studio Pro</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/fabric.js/5.3.1/fabric.min.js"></script>
+</head>
+<body>
+
+    <div class="glass-container">
+        <header class="app-header">
+            <div class="logo-zone">
+                <span class="logo-icon"></span>
+                <div>
+                    <h2>FrameCraft Studio</h2>
+            
+                </div>
+            </div>
+            <button id="themeToggle" class="icon-btn">🌓</button>
+        </header>
+
+        <main class="workspace">
+            <div class="canvas-section">
+                <div class="canvas-wrapper">
+                    <canvas id="canvas" width="1080" height="1080"></canvas>
+                </div>
+                <!-- <p class="hint-text text-center">💡 ছবির কোণায় ধরে টেনে বড়/ছোট (Crop) করুন এবং ওপরের গোল বৃত্ত ধরে ঘুরিয়ে (Rotate) অ্যাডজাস্ট করুন।</p> -->
+            </div>
+
+            <div class="control-section">
+                
+                <div class="control-card">
+                
+                    <div class="custom-control-grid">
+                        <div>
+                            <label> Color set:</label>
+                            <select id="frameStyleSelect" class="quality-select">
+                                <option value="gold">Premium Classic Gold</option>
+                                <option value="silver">Sleek Royal Silver</option>
+                                <option value="corporate">Minimal Corporate Blue </option>
+                            </select>
+                        </div>
+                        <div>
+                            <label>Frame border size:</label>
+                            <input type="range" id="frameThickness" min="20" max="90" value="45">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="control-card">
+                    
+                    <div class="space-y">
+                        <div>
+                            <label>Name:</label>
+                            <input type="text" id="inputName" placeholder="username" class="custom-input">
+                        </div>
+                        <div>
+                            <label>Designation:</label>
+                            <input type="text" id="inputDesignation" placeholder="Title" class="custom-input">
+                        </div>
+                        <button id="applyTextBtn" class="btn-primary" style="background: var(--accent); margin-top: 10px;">
+                                Add text
+                        </button>
+                    </div>
+                </div>
+
+                <div class="control-card space-y">
+                    <h3> Photo Upload & Download</h3>
+                    <div class="toolbar">
+                        <label class="upload-btn">
+                           Upload Photo
+                            <input type="file" id="upload" accept="image/*">
+                        </label>
+                        <button id="resetBtn" class="btn-secondary" disabled>Reset</button>
+                    </div>
+
+                    <div class="export-group">
+                        <select id="exportQuality" class="quality-select">
+                            <option value="1">Standard (1080p)</option>
+                            <option value="2">Super HD (2K)</option>
+                            <option value="3.8">Ultra HD (4K Export)</option>
+                        </select>
+                        <button id="downloadBtn" class="btn-primary" disabled> Download </button>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
